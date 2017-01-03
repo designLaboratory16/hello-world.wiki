@@ -40,4 +40,4 @@ ___
 
 ___
 ### Diagram:
-![Blink](https://github.com/designLaboratory/hello-world/doc/helloworld_bb.png)
+![Blink](https://github.com/designLaboratory/hello-world/blob/master/doc/helloworld_bb.png)
